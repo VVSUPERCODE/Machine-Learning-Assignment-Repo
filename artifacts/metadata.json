@@ -1,0 +1,111 @@
+{
+  "model_name": "HistGradientBoosting",
+  "model_version": "1.0.0",
+  "trained_at": "2026-12-02T05:38:39+00:00",
+  "selected_config": "lr=0.03,depth=3",
+  "target": "Churn",
+  "features": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "dataset": {
+    "name": "IBM Telco Customer Churn",
+    "train_rows": 4930,
+    "val_rows": 1056,
+    "test_rows": 1057,
+    "train_churn_rate": 0.2653144016227181
+  },
+  "training_config": {
+    "seed": 42,
+    "split": "stratified 70/15/15",
+    "selection_metric": "validation PR-AUC",
+    "imbalance_handling": "class_weight + validation-tuned threshold",
+    "candidates": {
+      "Dummy (prior)": [
+        "default"
+      ],
+      "Logistic Regression": [
+        "C=0.1",
+        "C=1.0"
+      ],
+      "HistGradientBoosting": [
+        "lr=0.03,depth=3",
+        "lr=0.03,depth=5",
+        "lr=0.1,depth=3",
+        "lr=0.1,depth=5"
+      ],
+      "Random Forest": [
+        "leaf=5",
+        "leaf=15"
+      ]
+    }
+  },
+  "threshold": 0.6129211815935931,
+  "validation_metrics": {
+    "threshold": 0.6129211815935931,
+    "accuracy": 0.7850378787878788,
+    "precision": 0.5759312320916905,
+    "recall": 0.7178571428571429,
+    "f1": 0.6391096979332274,
+    "f1_macro": 0.7430207963705246,
+    "roc_auc": 0.8487412555228279,
+    "pr_auc": 0.649660091684723,
+    "recall_at_precision": {
+      "min_precision": 0.5,
+      "recall": 0.8678571428571429,
+      "threshold": 0.46118790940775184
+    },
+    "confusion_matrix": {
+      "tn": 628,
+      "fp": 148,
+      "fn": 79,
+      "tp": 201
+    },
+    "n": 1056,
+    "positive_rate": 0.26515151515151514
+  },
+  "test_metrics": {
+    "threshold": 0.6129211815935931,
+    "accuracy": 0.78240302743614,
+    "precision": 0.5836065573770491,
+    "recall": 0.6334519572953736,
+    "f1": 0.6075085324232082,
+    "f1_macro": 0.7284924861068921,
+    "roc_auc": 0.8371542172652896,
+    "pr_auc": 0.6637905260677586,
+    "recall_at_precision": {
+      "min_precision": 0.5,
+      "recall": 0.7900355871886121,
+      "threshold": 0.47536100210126064
+    },
+    "confusion_matrix": {
+      "tn": 649,
+      "fp": 127,
+      "fn": 103,
+      "tp": 178
+    },
+    "n": 1057,
+    "positive_rate": 0.26584673604541154
+  },
+  "environment": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "rows": 7043,
+  "columns": 21,
+  "numeric_features": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "categorical_features": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "churn_rate": 0.2653698707936959,
+  "class_counts": {
+    "No Churn": 5174,
+    "Churn": 1869
+  },
+  "numeric_summary": {
+    "SeniorCitizen": {
+      "count": 7043.0,
+      "mean": 0.162,
+      "std": 0.369,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    },
+    "tenure": {
+      "count": 7043.0,
+      "mean": 32.371,
+      "std": 24.559,
+      "min": 0.0,
+      "25%": 9.0,
+      "50%": 29.0,
+      "75%": 55.0,
+      "max": 72.0
+    },
+    "MonthlyCharges": {
+      "count": 7043.0,
+      "mean": 64.762,
+      "std": 30.09,
+      "min": 18.25,
+      "25%": 35.5,
+      "50%": 70.35,
+      "75%": 89.85,
+      "max": 118.75
+    },
+    "TotalCharges": {
+      "count": 7032.0,
+      "mean": 2283.3,
+      "std": 2266.771,
+      "min": 18.8,
+      "25%": 401.45,
+      "50%": 1397.475,
+      "75%": 3794.738,
+      "max": 8684.8
+    }
+  },
+  "categorical_cardinality": {
+    "gender": 2,
+    "Partner": 2,
+    "Dependents": 2,
+    "PhoneService": 2,
+    "MultipleLines": 3,
+    "InternetService": 3,
+    "OnlineSecurity": 3,
+    "OnlineBackup": 3,
+    "DeviceProtection": 3,
+    "TechSupport": 3,
+    "StreamingTV": 3,
+    "StreamingMovies": 3,
+    "Contract": 3,
+    "PaperlessBilling": 2,
+    "PaymentMethod": 4
+  },
+  "cleaning_report": {
+    "rows_in": 7043,
+    "blank_total_charges": 11,
+    "duplicate_ids": 0,
+    "negative_numeric": 0,
+    "missing_by_column": {
+      "TotalCharges": 11
+    },
+    "rows_out": 7043
+  },
+  "split_sizes": {
+    "train": 4930,
+    "val": 1056,
+    "test": 1057
+  },
+  "split_churn_rate": {
+    "train": 0.2653144016227181,
+    "val": 0.26515151515151514,
+    "test": 0.26584673604541154
+  },
+  "data_source": {
+    "source": "real",
+    "url": "https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv",
+    "rows": 7043,
+    "downloaded_at": "2026-12-02T05:33:18+00:00",
+    "synthetic": false
+  }
+}

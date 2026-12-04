@@ -1,0 +1,7 @@
+{
+  "source": "real",
+  "url": "https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv",
+  "rows": 7043,
+  "downloaded_at": "2026-12-02T05:33:18+00:00",
+  "synthetic": false
+}

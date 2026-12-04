@@ -1,0 +1,197 @@
+{
+  "label": "SIMULATED_drift_demo",
+  "timestamp": "2026-12-02T05:38:41+00:00",
+  "n_reference": 4930,
+  "n_current": 1057,
+  "thresholds": {
+    "psi_low": 0.1,
+    "psi_high": 0.2,
+    "ks_alpha": 0.05
+  },
+  "overall_status": "significant",
+  "alert": true,
+  "significant_features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "Contract",
+    "PaymentMethod"
+  ],
+  "moderate_features": [],
+  "ks_flagged_features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "max_psi": 3.16997091829458,
+  "suggested_action": "ALERT: validate data quality, then review model performance on freshly labeled data; retrain only if drift persists and quality checks pass (no automatic retraining).",
+  "caveats": [
+    "PSI/KS thresholds are heuristics, not guarantees.",
+    "KS p-values become very sensitive on large samples; weigh with PSI.",
+    "Sample size adequate for PSI."
+  ],
+  "features": {
+    "SeniorCitizen": {
+      "type": "numeric",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 0.0005778147645754415,
+      "psi_level": "low",
+      "ks_stat": 0.008736885939577888,
+      "ks_pvalue": 0.9999998043084571,
+      "ks_shift": false
+    },
+    "tenure": {
+      "type": "numeric",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 3.16997091829458,
+      "psi_level": "significant",
+      "ks_stat": 0.49391480730223125,
+      "ks_pvalue": 1.2015653919294823e-194,
+      "ks_shift": true
+    },
+    "MonthlyCharges": {
+      "type": "numeric",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 1.3695734806044781,
+      "psi_level": "significant",
+      "ks_stat": 0.27301789864153014,
+      "ks_pvalue": 1.1023385597031532e-57,
+      "ks_shift": true
+    },
+    "TotalCharges": {
+      "type": "numeric",
+      "missing_rate_ref": 0.0014198782961460446,
+      "missing_rate_cur": 0.0,
+      "psi": 1.4769604460422796,
+      "psi_level": "significant",
+      "ks_stat": 0.23387855087553622,
+      "ks_pvalue": 2.8187656949969277e-42,
+      "ks_shift": true
+    },
+    "gender": {
+      "type": "categorical",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 0.0015371321992714497,
+      "psi_level": "low",
+      "unseen_categories": []
+    },
+    "Partner": {
+      "type": "categorical",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 7.063826434293239e-05,
+      "psi_level": "low",
+      "unseen_categories": []
+    },
+    "Dependents": {
+      "type": "categorical",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 0.0008855184164596941,
+      "psi_level": "low",
+      "unseen_categories": []
+    },
+    "PhoneService": {
+      "type": "categorical",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 0.0008993240633898719,
+      "psi_level": "low",
+      "unseen_categories": []
+    },
+    "MultipleLines": {
+      "type": "categorical",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 0.0026166382206561593,
+      "psi_level": "low",
+      "unseen_categories": []
+    },
+    "InternetService": {
+      "type": "categorical",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 0.0024231765398686758,
+      "psi_level": "low",
+      "unseen_categories": []
+    },
+    "OnlineSecurity": {
+      "type": "categorical",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 0.0006185163004567133,
+      "psi_level": "low",
+      "unseen_categories": []
+    },
+    "OnlineBackup": {
+      "type": "categorical",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 0.0009306252481597656,
+      "psi_level": "low",
+      "unseen_categories": []
+    },
+    "DeviceProtection": {
+      "type": "categorical",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 0.00062693130295871,
+      "psi_level": "low",
+      "unseen_categories": []
+    },
+    "TechSupport": {
+      "type": "categorical",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 0.004301220275805789,
+      "psi_level": "low",
+      "unseen_categories": []
+    },
+    "StreamingTV": {
+      "type": "categorical",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 0.00503562527228577,
+      "psi_level": "low",
+      "unseen_categories": []
+    },
+    "StreamingMovies": {
+      "type": "categorical",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 0.005297431451020676,
+      "psi_level": "low",
+      "unseen_categories": []
+    },
+    "Contract": {
+      "type": "categorical",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 0.3309705848412623,
+      "psi_level": "significant",
+      "unseen_categories": []
+    },
+    "PaperlessBilling": {
+      "type": "categorical",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 0.0013368945248443042,
+      "psi_level": "low",
+      "unseen_categories": []
+    },
+    "PaymentMethod": {
+      "type": "categorical",
+      "missing_rate_ref": 0.0,
+      "missing_rate_cur": 0.0,
+      "psi": 1.5011485538956246,
+      "psi_level": "significant",
+      "unseen_categories": [
+        "Crypto wallet"
+      ]
+    }
+  }
+}

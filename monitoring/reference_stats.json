@@ -1,0 +1,135 @@
+{
+  "created_at": "2026-12-02T05:38:29+00:00",
+  "n": 4930,
+  "numeric": {
+    "SeniorCitizen": {
+      "mean": 0.16105476673427993,
+      "std": 0.3676187445295396,
+      "min": 0,
+      "max": 1,
+      "quantiles": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "missing_rate": 0.0
+    },
+    "tenure": {
+      "mean": 32.47119675456389,
+      "std": 24.64634996163026,
+      "min": 0,
+      "max": 72,
+      "quantiles": [
+        1.0,
+        9.0,
+        29.0,
+        56.0,
+        72.0
+      ],
+      "missing_rate": 0.0
+    },
+    "MonthlyCharges": {
+      "mean": 64.95008113590264,
+      "std": 30.243673737992296,
+      "min": 18.4,
+      "max": 118.75,
+      "quantiles": [
+        19.65,
+        35.5,
+        70.57499999999999,
+        90.05,
+        107.5275
+      ],
+      "missing_rate": 0.0
+    },
+    "TotalCharges": {
+      "mean": 2305.0704854763358,
+      "std": 2292.550953947338,
+      "min": 18.85,
+      "max": 8684.8,
+      "quantiles": [
+        49.660000000000004,
+        399.8,
+        1389.2,
+        3860.3,
+        6989.674999999999
+      ],
+      "missing_rate": 0.0014198782961460446
+    }
+  },
+  "categorical": {
+    "gender": {
+      "Male": 0.50264,
+      "Female": 0.49736
+    },
+    "Partner": {
+      "No": 0.51886,
+      "Yes": 0.48114
+    },
+    "Dependents": {
+      "No": 0.70243,
+      "Yes": 0.29757
+    },
+    "PhoneService": {
+      "Yes": 0.89939,
+      "No": 0.10061
+    },
+    "MultipleLines": {
+      "No": 0.47606,
+      "Yes": 0.42333,
+      "No phone service": 0.10061
+    },
+    "InternetService": {
+      "Fiber optic": 0.44158,
+      "DSL": 0.34178,
+      "No": 0.21663
+    },
+    "OnlineSecurity": {
+      "No": 0.49473,
+      "Yes": 0.28864,
+      "No internet service": 0.21663
+    },
+    "OnlineBackup": {
+      "No": 0.43448,
+      "Yes": 0.34888,
+      "No internet service": 0.21663
+    },
+    "DeviceProtection": {
+      "No": 0.43408,
+      "Yes": 0.34929,
+      "No internet service": 0.21663
+    },
+    "TechSupport": {
+      "No": 0.48905,
+      "Yes": 0.29432,
+      "No internet service": 0.21663
+    },
+    "StreamingTV": {
+      "Yes": 0.39371,
+      "No": 0.38966,
+      "No internet service": 0.21663
+    },
+    "StreamingMovies": {
+      "No": 0.39168,
+      "Yes": 0.39168,
+      "No internet service": 0.21663
+    },
+    "Contract": {
+      "Month-to-month": 0.54848,
+      "Two year": 0.24178,
+      "One year": 0.20974
+    },
+    "PaperlessBilling": {
+      "Yes": 0.59229,
+      "No": 0.40771
+    },
+    "PaymentMethod": {
+      "Electronic check": 0.3355,
+      "Mailed check": 0.22779,
+      "Bank transfer (automatic)": 0.22028,
+      "Credit card (automatic)": 0.21643
+    }
+  }
+}

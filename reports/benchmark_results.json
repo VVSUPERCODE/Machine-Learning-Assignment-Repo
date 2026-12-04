@@ -1,0 +1,221 @@
+{
+  "generated_at": "2026-12-02T05:39:08+00:00",
+  "disclaimer": "Measured on this machine against a locally spawned uvicorn process (single worker, sequential client). Results are environment-dependent and not production SLAs.",
+  "environment": {
+    "platform": "Linux-6.18.44-fc-v1098-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "cpu_count": 2
+  },
+  "config": {
+    "requests": 500,
+    "warmup": 20,
+    "batch_records": 20000
+  },
+  "online_predict": {
+    "requests": 500,
+    "successful": 500,
+    "failed": 0,
+    "mean_ms": 41.921745164001315,
+    "p50_ms": 40.436821500009046,
+    "p95_ms": 53.40123635000678,
+    "p99_ms": 62.692065609986656,
+    "min_ms": 35.81159899999875,
+    "max_ms": 68.19095299999844,
+    "std_ms": 5.132973745271448,
+    "requests_per_sec": 23.853335109717303,
+    "wall_time_sec": 20.96142940599998
+  },
+  "api_batch_predict": {
+    "requests": 20,
+    "successful": 20,
+    "failed": 0,
+    "mean_ms": 49.39243250000516,
+    "p50_ms": 47.466173000003664,
+    "p95_ms": 60.12992459999964,
+    "p99_ms": 62.812794520003756,
+    "min_ms": 44.99903600003563,
+    "max_ms": 63.483512000004794,
+    "std_ms": 4.612972229631847,
+    "requests_per_sec": 17.55422620501772,
+    "wall_time_sec": 1.1393267789999868,
+    "records_per_request": 100,
+    "records_per_sec": 1755.422620501772
+  },
+  "batch_cli": {
+    "input": "/tmp/tmps08jll21/in.csv",
+    "output": "/tmp/tmps08jll21/out.csv",
+    "records": 20000,
+    "succeeded": 20000,
+    "failed": 0,
+    "missing_columns": [],
+    "unexpected_columns": [],
+    "duration_sec": 0.4763,
+    "records_per_sec": 41992.9,
+    "note": "includes CSV read, validation, scoring, CSV write and model load"
+  },
+  "robustness": {
+    "passed": 15,
+    "total": 15,
+    "cases": [
+      {
+        "case": "valid record",
+        "expected_status": 200,
+        "actual_status": 200,
+        "passed": true,
+        "probability": 0.7218,
+        "warnings": [],
+        "no_crash": true
+      },
+      {
+        "case": "unseen category (Contract='Lifetime')",
+        "expected_status": 200,
+        "actual_status": 200,
+        "passed": true,
+        "probability": 0.2973,
+        "warnings": [
+          "unseen category in Contract"
+        ],
+        "no_crash": true
+      },
+      {
+        "case": "unseen category (PaymentMethod='Crypto')",
+        "expected_status": 200,
+        "actual_status": 200,
+        "passed": true,
+        "probability": 0.6152,
+        "warnings": [
+          "unseen category in PaymentMethod"
+        ],
+        "no_crash": true
+      },
+      {
+        "case": "null TotalCharges (missing value)",
+        "expected_status": 200,
+        "actual_status": 200,
+        "passed": true,
+        "probability": 0.7112,
+        "warnings": [
+          "missing values imputed"
+        ],
+        "no_crash": true
+      },
+      {
+        "case": "omitted optional TotalCharges",
+        "expected_status": 200,
+        "actual_status": 200,
+        "passed": true,
+        "probability": 0.7112,
+        "warnings": [
+          "missing values imputed"
+        ],
+        "no_crash": true
+      },
+      {
+        "case": "extreme outlier MonthlyCharges=99999",
+        "expected_status": 200,
+        "actual_status": 200,
+        "passed": true,
+        "probability": 0.7331,
+        "warnings": [],
+        "no_crash": true
+      },
+      {
+        "case": "extreme outlier tenure=500",
+        "expected_status": 200,
+        "actual_status": 200,
+        "passed": true,
+        "probability": 0.3915,
+        "warnings": [],
+        "no_crash": true
+      },
+      {
+        "case": "impossible tenure=100000",
+        "expected_status": 422,
+        "actual_status": 422,
+        "passed": true,
+        "probability": null,
+        "warnings": null,
+        "no_crash": true
+      },
+      {
+        "case": "negative MonthlyCharges",
+        "expected_status": 422,
+        "actual_status": 422,
+        "passed": true,
+        "probability": null,
+        "warnings": null,
+        "no_crash": true
+      },
+      {
+        "case": "wrong type tenure='abc'",
+        "expected_status": 422,
+        "actual_status": 422,
+        "passed": true,
+        "probability": null,
+        "warnings": null,
+        "no_crash": true
+      },
+      {
+        "case": "missing required field Contract",
+        "expected_status": 422,
+        "actual_status": 422,
+        "passed": true,
+        "probability": null,
+        "warnings": null,
+        "no_crash": true
+      },
+      {
+        "case": "empty string category",
+        "expected_status": 422,
+        "actual_status": 422,
+        "passed": true,
+        "probability": null,
+        "warnings": null,
+        "no_crash": true
+      },
+      {
+        "case": "SeniorCitizen=2",
+        "expected_status": 422,
+        "actual_status": 422,
+        "passed": true,
+        "probability": null,
+        "warnings": null,
+        "no_crash": true
+      },
+      {
+        "case": "empty JSON body",
+        "expected_status": 422,
+        "actual_status": 422,
+        "passed": true,
+        "probability": null,
+        "warnings": null,
+        "no_crash": true
+      },
+      {
+        "case": "malformed JSON",
+        "expected_status": 422,
+        "actual_status": 422,
+        "passed": true,
+        "no_crash": true
+      }
+    ]
+  },
+  "server_side_metrics": {
+    "since": "2026-12-02T05:38:44+00:00",
+    "requests": 555,
+    "predicted_records": 547,
+    "errors": 8,
+    "error_rate": 0.0144,
+    "failed_predictions": 0,
+    "latency_ms": {
+      "mean": 40.43331933513484,
+      "p50": 39.17092599999705,
+      "p95": 53.33494190000461,
+      "p99": 62.309264639977854
+    },
+    "alerts": {
+      "error_rate": false,
+      "p95_latency": false
+    }
+  }
+}

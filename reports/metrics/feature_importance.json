@@ -1,0 +1,97 @@
+[
+  {
+    "feature": "tenure",
+    "importance": 0.12109848809872618,
+    "std": 0.014661552564872908
+  },
+  {
+    "feature": "Contract",
+    "importance": 0.10561007235704392,
+    "std": 0.024598408066476875
+  },
+  {
+    "feature": "InternetService",
+    "importance": 0.031488228835568635,
+    "std": 0.012773955642081758
+  },
+  {
+    "feature": "MonthlyCharges",
+    "importance": 0.024981204627518783,
+    "std": 0.012468870416472029
+  },
+  {
+    "feature": "TotalCharges",
+    "importance": 0.02318538443236944,
+    "std": 0.009542372562718565
+  },
+  {
+    "feature": "TechSupport",
+    "importance": 0.017713940794894568,
+    "std": 0.004475709666106337
+  },
+  {
+    "feature": "OnlineSecurity",
+    "importance": 0.013018281664968389,
+    "std": 0.009017275490413281
+  },
+  {
+    "feature": "PaperlessBilling",
+    "importance": 0.01210643112542662,
+    "std": 0.008358301436613614
+  },
+  {
+    "feature": "OnlineBackup",
+    "importance": 0.00406094385571838,
+    "std": 0.0029097496375174695
+  },
+  {
+    "feature": "SeniorCitizen",
+    "importance": 0.0035826849306090703,
+    "std": 0.000843215625752142
+  },
+  {
+    "feature": "PaymentMethod",
+    "importance": 0.0008972326316152746,
+    "std": 0.009646407628515104
+  },
+  {
+    "feature": "StreamingMovies",
+    "importance": 0.00035847220405611503,
+    "std": 0.0008796003417562997
+  },
+  {
+    "feature": "gender",
+    "importance": 0.0003134308813706133,
+    "std": 0.000298192360259466
+  },
+  {
+    "feature": "PhoneService",
+    "importance": 2.864862563962678e-05,
+    "std": 5.9688860931241e-05
+  },
+  {
+    "feature": "Partner",
+    "importance": 4.082369642843808e-06,
+    "std": 1.0855019264449885e-05
+  },
+  {
+    "feature": "DeviceProtection",
+    "importance": 0.0,
+    "std": 0.0
+  },
+  {
+    "feature": "StreamingTV",
+    "importance": -0.0006544747920184558,
+    "std": 0.0004139018926107578
+  },
+  {
+    "feature": "MultipleLines",
+    "importance": -0.0027983353508919118,
+    "std": 0.004723152836468535
+  },
+  {
+    "feature": "Dependents",
+    "importance": -0.003041411212701628,
+    "std": 0.0029556720138292168
+  }
+]

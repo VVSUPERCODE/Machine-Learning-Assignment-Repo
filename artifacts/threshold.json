@@ -1,0 +1,6 @@
+{
+  "threshold": 0.6129211815935931,
+  "selection_metric": "f1_macro (validation)",
+  "risk_low_max": 0.3,
+  "risk_rule": "Low<risk_low_max<=Medium<threshold<=High"
+}
